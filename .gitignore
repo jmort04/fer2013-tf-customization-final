@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset, logs, checkpoints, and exported artifacts
+data/
+logs/
+checkpoints/
+exports/
+*.h5
+*.keras
+*.tflite
+*.pb
+
+# IDE & OS files
+.DS_Store
+Thumbs.db
+*.egg-info/
+.pytest_cache/
+artifacts/
