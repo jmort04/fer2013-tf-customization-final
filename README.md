@@ -6,7 +6,7 @@ Facial expression recognition on **FER-2013** across 7 emotion classes (`angry`,
 
 - **Repository Visibility:** Public (`https://github.com/jmort04/fer2013-tf-customization-final`)
 - **Release Tag:** `v1.0-submission`
-- **Pinned Commit Hash:** `5db57a54304f771625fa762c53f004f0999901ad` *(update to match `git rev-parse HEAD` after your final commit)*
+- **Pinned Commit Hash:** `ab00f47aaefc60bb4fb224b0e88ed493839c9faf` *(update to match `git rev-parse HEAD` after your final commit)*
 - **Full Report:** See [report.md](report.md) for architecture details, ablation takeaways, error analysis, and model recommendations.
 
 ## Repository Structure
